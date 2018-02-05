@@ -1,2 +1,1 @@
-https://leanstack.com/projects/398682/canvases/472263
-
+![ma vision](https://raw.githubusercontent.com/datalocale/dataviz-finances-gironde/wiki/visionDatavizFinances.PNG)
